@@ -23,7 +23,6 @@ These are specific goals that you must meet to achieve the mission.
 *瘦脸
 *美白
 *眼影
-*美颜
 *磨皮
 *靓睫毛
 *美唇
@@ -33,18 +32,12 @@ These are specific goals that you must meet to achieve the mission.
 
 This is the overall plan you'll follow to meet your objectives.
 
-*
+* 
 *
 
 ### Tactics ###
 
 These are specific sets of actions needed to execute your strategy.
-
-*
-*
-
-
-### Mission ###
 
 *
 *
