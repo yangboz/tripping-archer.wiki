@@ -20,12 +20,14 @@ This is also your organization's purpose, but expressed in terms of key measures
 
 These are specific goals that you must meet to achieve the mission.
 
+*瘦脸
 *美白
 *眼影
 *美颜
 *磨皮
 *靓睫毛
 *美唇
+*眼线
 
 ### Strategies ###
 
